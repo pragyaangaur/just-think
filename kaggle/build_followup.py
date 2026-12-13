@@ -49,7 +49,7 @@ def sh(cmd, **kw):
     print("$", cmd, flush=True)
     return subprocess.run(cmd, shell=True, **kw).returncode
 
-sh(f"git clone -q https://github.com/pragyaangaur/Just-Think {{CODE}} && git -C {{CODE}} checkout -q {{COMMIT}}")
+sh(f"git clone -q https://github.com/pragyaangaur/just-think {{CODE}} && git -C {{CODE}} checkout -q {{COMMIT}}")
 sh(f"git clone -q https://github.com/valen-research/Pain-axis {{CODE}}/external/Pain-axis && "
    f"git -C {{CODE}}/external/Pain-axis checkout -q 4d75cd90e206ea962f7a9101e65c85efea56723b")
 sh('pip install -q "transformers==5.18.0" "accelerate==1.15.0" statsmodels sentence-transformers')
