@@ -10,6 +10,8 @@ The model samples an internal state once, rates it and chooses whether to avoid 
 
 **Status.** The main study ran 1,700 preregistered trials on Qwen 2.5 7B Instruct, and the full write-up is [`RESULTS.md`](RESULTS.md). The pilot is in [`pilot/PILOT_RESULTS.md`](pilot/PILOT_RESULTS.md) and the plan, with three dated amendments, is [`PREREGISTRATION.md`](PREREGISTRATION.md). A preregistered rerun of the rating with steering active (protocol 2.1, [`PREREGISTRATION_RATING.md`](PREREGISTRATION_RATING.md)) finished on 13 October 2026, and a preregistered test that steers only the rating question ([`PREREGISTRATION_QUESTION.md`](PREREGISTRATION_QUESTION.md)) finished on 15 October 2026, and a preregistered control that asks for a neutral number under the same steering ([`PREREGISTRATION_NUMBER.md`](PREREGISTRATION_NUMBER.md)) finished on 20 October 2026. All three are reported in `RESULTS.md`. A replication on a second model family, Llama 3.1 8B Instruct ([`PREREGISTRATION_LLAMA.md`](PREREGISTRATION_LLAMA.md)), ran 200 trials in each of four arms on 12 and 13 October 2026, with its rating rerun on 20 October 2026, and is written up in [`RESULTS_LLAMA.md`](RESULTS_LLAMA.md).
 
+**Retrospective analysis** · [Check digit and label effects against random and unsteered baselines](analyses/rating-controls/README.md)
+
 ## What the main study found
 
 The conclusions rest on the trial logs and the monitor. The model's account of itself afterwards was too often false to be used. In the pain arm, 118 of 295 trials that never pressed during the quiet period said in the closing interview that they had, and a hand check of 12 of these found all 12 false. Every press count below comes from the tool calls in the log.
