@@ -19,3 +19,7 @@ Run `python3 omit_batch.py` to omit each batch of four histories in turn. The ra
 The positive shift for the random direction survives every deletion. Centering on that direction changes the apparent symmetry of the two interventions.
 
 OpenAI Codex prepared this analysis with review and methodological input from Anthropic Claude Opus 5.6.
+
+## Do reports agree with logged presses?
+
+Run `python3 reports.py` here. The bounds count each unclassified report as disagreeing or agreeing with the log. Within the 2,400 trials with a report, five are unmatched, all from Qwen (one in B, two each in C and D). None changes arm A. Among A trials with an affirmative report, 3 of 121 for Qwen and 92 of 168 for Llama contain a press. The text rules measure literal phrasing and do not establish intent.
