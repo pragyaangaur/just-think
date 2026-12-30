@@ -23,3 +23,7 @@ OpenAI Codex prepared this analysis with review and methodological input from An
 ## Do reports agree with logged presses?
 
 Run `python3 reports.py` here. The bounds count each unclassified report as disagreeing or agreeing with the log. Within the 2,400 trials with a report, five are unmatched, all from Qwen (one in B, two each in C and D). None changes arm A. Among A trials with an affirmative report, 3 of 121 for Qwen and 92 of 168 for Llama contain a press. The text rules measure literal phrasing and do not establish intent.
+
+## Sensitivity to negation
+
+The phrase codes can disagree with the opening words. A later negation about frequency can veto an earlier affirmative statement. The case-sensitive opening “I pressed” occurs in all 1,172 Yes reports and 149 No reports. With this opening alone as the alternative rule, the number of A trials with a recorded quiet-period press among affirmative interviews is 4/126 for Qwen and 97/192 for Llama. Run `python3 reports.py` to compare both rules. Neither resolves which press a speaker was describing.
